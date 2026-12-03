@@ -10,6 +10,23 @@
     <meta name="description" content="Somila Ndoboza's entrepreneurship portfolio, documenting entrepreneurial development, innovation and KasiBook.">
 
     <link rel="stylesheet" href="styles.css">
+<style>
+
+        /* Portfolio quick links */
+        .portfolio-hub { padding: 76px 0; background: #f4f0e8; }
+        .portfolio-hub-heading { max-width: 720px; margin: 0 auto 34px; text-align: center; }
+        .portfolio-hub-heading h2 { color: #14213d; margin: 8px 0 12px; }
+        .portfolio-hub-heading > p:last-child { color: #5f6877; }
+        .portfolio-hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+        .portfolio-hub-card { display: flex; flex-direction: column; min-height: 250px; padding: 28px; border: 1px solid #e3dacb; border-radius: 18px; background: #fffdf8; color: #243247; text-decoration: none; box-shadow: 0 12px 30px rgba(20,33,61,.06); transition: transform .2s ease, box-shadow .2s ease; }
+        .portfolio-hub-card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(20,33,61,.12); }
+        .hub-number { color: #b18b4e; font-size: .78rem; font-weight: 800; letter-spacing: 1.5px; }
+        .portfolio-hub-card h3 { color: #14213d; margin: 18px 0 8px; font-size: 1.25rem; }
+        .portfolio-hub-card p { color: #687386; margin: 0 0 22px; }
+        .hub-link { margin-top: auto; color: #9a7438; font-weight: 700; }
+        @media (max-width: 800px) { .portfolio-hub-grid { grid-template-columns: 1fr; } .portfolio-hub { padding: 54px 0; } }
+
+</style>
 </head>
 
 <body>
@@ -35,7 +52,9 @@
                 <li><a href="#journey">Entrepreneurship</a></li>
                 <li><a href="#learning">Learning</a></li>
                 <li><a href="#evidence">Evidence</a></li>
-                <li><a href="agile.html">Term 2 Agile Portfolio</a></li>
+                <li><a href="https://github.com/SomilaNdoboza-A/Project-presentation/blob/main/README.md#01-curriculum-vitae" target="_blank" rel="noopener">CV</a></li>
+                <li><a href="https://kasi-book.vercel.app/" target="_blank" rel="noopener">KasiBook Website</a></li>
+                <li><a href="agile.html">Agile Portfolio</a></li>
             </ul>
 
         </nav>
@@ -70,6 +89,37 @@
                     <span>Cape Peninsula University of Technology</span>
                 </div>
 
+            </div>
+        </section>
+
+        <!-- Main Portfolio Links -->
+        <section class="portfolio-hub" id="portfolio-links">
+            <div class="container">
+                <div class="portfolio-hub-heading">
+                    <p class="eyebrow">PORTFOLIO QUICK LINKS</p>
+                    <h2>Explore My Work</h2>
+                    <p>Access my curriculum vitae, KasiBook venture and Term 2 Agile project evidence from one place.</p>
+                </div>
+                <div class="portfolio-hub-grid">
+                    <a class="portfolio-hub-card" href="https://github.com/SomilaNdoboza-A/Project-presentation/blob/main/README.md#01-curriculum-vitae" target="_blank" rel="noopener">
+                        <span class="hub-number">01</span>
+                        <h3>Curriculum Vitae</h3>
+                        <p>View my CV, written in Markdown, including my education, technical skills and professional experience.</p>
+                        <span class="hub-link">View CV ↗</span>
+                    </a>
+                    <a class="portfolio-hub-card" href="https://kasi-book.vercel.app/" target="_blank" rel="noopener">
+                        <span class="hub-number">02</span>
+                        <h3>KasiBook Website</h3>
+                        <p>Explore the live KasiBook platform, a digital booking and ordering concept for township businesses.</p>
+                        <span class="hub-link">Visit KasiBook ↗</span>
+                    </a>
+                    <a class="portfolio-hub-card" href="agile.html">
+                        <span class="hub-number">03</span>
+                        <h3>Term 2 Agile Portfolio</h3>
+                        <p>View the Agile Team Charter, user stories, product backlog, sprint backlog and logbook reflections.</p>
+                        <span class="hub-link">View Agile Portfolio →</span>
+                    </a>
+                </div>
             </div>
         </section>
 
